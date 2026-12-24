@@ -71,6 +71,8 @@ struct ReaderView: View {
         .background(Color.paper.ignoresSafeArea())
         .foregroundStyle(Color.ink)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbarBackground(Color.paper, for: .navigationBar)
+        .toolbarBackground(.visible, for: .navigationBar)
         .toolbar {
             ToolbarItemGroup(placement: .topBarTrailing) {
                 Button { textSize = max(18, textSize - 3) } label: { Image(systemName: "textformat.size.smaller") }
