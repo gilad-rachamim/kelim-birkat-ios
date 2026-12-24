@@ -23,6 +23,7 @@ struct DayOptionsView: View {
                     Text("השינוי תקף עד שסוגרים את האפליקציה. ביום טוב ובחול המועד מסמנים גם את שם החג.")
                 }
                 Button("חזרה לפי התאריך") { session.manual = nil; dismiss() }
+                    .foregroundStyle(Color.oliveText)
             }
             .tint(Color.olive)
             .navigationTitle("התוספות")
@@ -48,6 +49,7 @@ struct HelpView: View {
                     Text("כפתורי האות למעלה מגדילים ומקטינים. כפתור הסימנייה שומר את הדף.")
                     Text("תוספות היום מסומנות בפס זהוב בצד.")
                     Button("להציג שוב את ההדרכה", action: showGuideAgain)
+                        .foregroundStyle(Color.oliveText)
                 }
                 Section("הגדרות") {
                     Toggle("אני בחוץ לארץ (יום טוב שני)", isOn: $diaspora)
