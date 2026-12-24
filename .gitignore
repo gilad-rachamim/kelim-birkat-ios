@@ -1,0 +1,5 @@
+*.xcodeproj
+Info.plist
+build/
+tools/texts_review.txt
+__pycache__/
