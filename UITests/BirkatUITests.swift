@@ -13,6 +13,7 @@ final class BirkatUITests: XCTestCase {
     }
 
     private func shot(_ name: String) {
+        Thread.sleep(forTimeInterval: 1) // let sheets and page transitions settle
         let a = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         a.name = name
         a.lifetime = .keepAlways
